@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: #020308;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+#droneCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+
+#droneCanvas:active {
+  cursor: grabbing;
+}
+
+.hud-top {
+  position: fixed;
+  top: 18px;
+  left: 20px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.stage-pill {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(15, 17, 28, 0.55);
+  border: 1px solid rgba(255, 224, 196, 0.16);
+  color: rgba(255, 234, 214, 0.82);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: opacity 0.4s ease;
+}
+
+.hud-bottom {
+  position: fixed;
+  bottom: 18px;
+  right: 20px;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.ctrl-btn {
+  appearance: none;
+  border: 1px solid rgba(255, 224, 196, 0.22);
+  background: rgba(16, 18, 30, 0.68);
+  color: #fde8d7;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform 0.18s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.ctrl-btn:hover {
+  background: rgba(36, 38, 60, 0.85);
+  border-color: rgba(255, 224, 196, 0.45);
+  transform: translateY(-1px);
+}
+
+.ctrl-btn:active {
+  transform: scale(0.97);
+}
+
+.ctrl-btn.active {
+  background: rgba(255, 210, 175, 0.18);
+  border-color: rgba(255, 220, 190, 0.55);
+}
+
+.hint-toast {
+  position: fixed;
+  bottom: 22px;
+  left: 20px;
+  z-index: 9;
+  color: rgba(255, 232, 212, 0.48);
+  font-size: 11.5px;
+  letter-spacing: 0.03em;
+  pointer-events: none;
+  transition: opacity 0.8s ease;
+}
+
+@media (max-width: 640px) {
+  .hud-bottom {
+    left: 10px;
+    right: 10px;
+    bottom: 14px;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .ctrl-btn {
+    padding: 7px 10px;
+    font-size: 11.5px;
+  }
+
+  #fullscreenBtn {
+    display: none;
+  }
+
+  .hint-toast {
+    display: none;
+  }
+}

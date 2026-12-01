@@ -1,0 +1,4 @@
+# Ignore large local reference media files
+*.mp4
+*.jpg
+120947.png

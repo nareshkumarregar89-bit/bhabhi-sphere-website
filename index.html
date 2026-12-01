@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Drone Show — BHABHI ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="droneCanvas"></canvas>
+
+  <div class="hud-top">
+    <span class="stage-pill" id="stageLabel">Taking Off...</span>
+  </div>
+
+  <div class="hud-bottom">
+    <button class="ctrl-btn" id="replayBtn" title="Replay full show">↻ Replay</button>
+    <button class="ctrl-btn" id="toggleFormationBtn" title="Switch between Sphere and Portrait">✦ Sphere</button>
+    <button class="ctrl-btn" id="fireworkBtn" title="Launch extra fireworks">🎆 Fireworks</button>
+    <button class="ctrl-btn" id="musicBtn" title="Play or choose background music">♪ Music</button>
+    <button class="ctrl-btn" id="fullscreenBtn" title="Toggle Fullscreen">⛶ Full</button>
+    <input type="file" id="musicInput" accept="audio/*" hidden />
+  </div>
+
+  <div class="hint-toast" id="hintToast">Move mouse or drag to tilt in 3D • Tap sky for fireworks</div>
+
+  <script src="dots-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
